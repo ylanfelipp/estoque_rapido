@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body, #root {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+table {
+    width: 600px;
+    text-align: center;
+}
+
+table thead {
+    background-color: #FFFFFF;
+    color: #023047;
+    height: 50px;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #f5ebe0;
+    color: #023047;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #e3d5ca;
+    color: #023047;
+}
+
+table tbody tr td {
+    padding: 0.5rem;
+}
+
+table tbody tr td div.circulo {
+    background-color: #FF0000;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+table tbody tr td:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
